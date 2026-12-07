@@ -4115,7 +4115,7 @@
       <div class="block">
         <h4>Qué:</h4>
         <ul>
-          <li>Utiliza -ldflags="-w -s" para eliminar la información de depuración.</li>
+          <li>Utilizar -ldflags="-w -s" para eliminar la información de depuración.</li>
         </ul>
       </div>
 
@@ -4130,6 +4130,40 @@
         <h4>Caso de uso en la vida real:</h4>
         <p>
           Despliegue de microservicios ligeros.
+        </p>
+      </div>
+    </section>
+
+    <hr />
+
+     <section class="question">
+      <h3>12. ¿Cómo se visualiza el resultado en lenguaje ensamblador de una función en Go?</h3>
+
+      <div class="block">
+        <h4>Por qué:</h4>
+        <p>
+          Optimizar el rendimiento del código de bajo nivel.
+        </p>
+      </div>
+
+      <div class="block">
+        <h4>Qué:</h4>
+        <ul>
+          <li>Utilizar el flag -S para mostrar el código ensamblador durante la compilación.</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h4>Cómo:</h4>
+        <pre><code>
+          go build -gcflags="-S" main.go
+        </code></pre>
+      </div>
+
+      <div class="block">
+        <h4>Caso de uso en la vida real:</h4>
+        <p>
+          Ajuste de algoritmos criptográficos.
         </p>
       </div>
     </section>
