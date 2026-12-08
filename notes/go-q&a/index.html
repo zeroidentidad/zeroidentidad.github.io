@@ -4170,6 +4170,75 @@
 
     <hr />
 
+     <section class="question">
+      <h3>13. ¿Cuál es el propósito de go version -m?</h3>
+
+      <div class="block">
+        <h4>Por qué:</h4>
+        <p>
+          Para inspeccionar las versiones de los módulos integradas en un binario.
+        </p>
+      </div>
+
+      <div class="block">
+        <h4>Qué:</h4>
+        <ul>
+          <li>Muestra información sobre el módulo y la versión de un binario compilado.</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h4>Cómo:</h4>
+        <pre><code>
+          go version -m app
+        </code></pre>
+      </div>
+
+      <div class="block">
+        <h4>Caso de uso en la vida real:</h4>
+        <p>
+          Auditoría de dependencias en binarios de producción.
+        </p>
+      </div>
+    </section>
+
+    <hr />
+
+     <section class="question">
+      <h3>14. ¿Cómo se utiliza «go doc» para ver la documentación de un paquete?</h3>
+
+      <div class="block">
+        <h4>Por qué:</h4>
+        <p>
+          Accede rápidamente a la documentación sin salir de la terminal.
+        </p>
+      </div>
+
+      <div class="block">
+        <h4>Qué:</h4>
+        <ul>
+          <li>Muestra comentarios para paquetes, tipos o funciones.</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h4>Cómo:</h4>
+        <pre><code>
+          go doc net/http
+          go doc fmt.Printf
+        </code></pre>
+      </div>
+
+      <div class="block">
+        <h4>Caso de uso en la vida real:</h4>
+        <p>
+          Aprender las API de librerias durante el desarrollo.
+        </p>
+      </div>
+    </section>
+
+    <hr />
+
   </main>
 
 </body>
