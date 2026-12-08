@@ -4239,6 +4239,41 @@
 
     <hr />
 
+     <section class="question">
+      <h3>15. ¿Cómo se compila un binario de pruebas en Go?</h3>
+
+      <div class="block">
+        <h4>Por qué:</h4>
+        <p>
+          Para ejecutar pruebas en entornos aislados (p. ej., Docker).
+        </p>
+      </div>
+
+      <div class="block">
+        <h4>Qué:</h4>
+        <ul>
+          <li>Utilizar `go test -c` para generar un binario de prueba.</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h4>Cómo:</h4>
+        <pre><code>
+          go test -c -o test_binary
+          ./test_binary -test.v
+        </code></pre>
+      </div>
+
+      <div class="block">
+        <h4>Caso de uso en la vida real:</h4>
+        <p>
+          Pruebas de integración en flujos de trabajo CI/CD.
+        </p>
+      </div>
+    </section>
+
+    <hr />
+
   </main>
 
 </body>
