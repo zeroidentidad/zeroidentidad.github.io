@@ -4274,6 +4274,75 @@
 
     <hr />
 
+     <section class="question">
+      <h3>16. ¿Cómo se utiliza «go list» para inspeccionar las dependencias?</h3>
+
+      <div class="block">
+        <h4>Por qué:</h4>
+        <p>
+          Enumera las dependencias directas y transitivas.
+        </p>
+      </div>
+
+      <div class="block">
+        <h4>Qué:</h4>
+        <ul>
+          <li>Imprime los metadatos del módulo y del paquete.</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h4>Cómo:</h4>
+        <pre><code>
+          go list -m all         # Todas las dependencias
+          go list -json ./...    # Información del paquete en formato JSON
+        </code></pre>
+      </div>
+
+      <div class="block">
+        <h4>Caso de uso en la vida real:</h4>
+        <p>
+          Generación de informes de dependencias para auditorías.
+        </p>
+      </div>
+    </section>
+
+    <hr />
+
+      <section class="question">
+      <h3>17. ¿Cuál es el propósito de go mod download?</h3>
+
+      <div class="block">
+        <h4>Por qué:</h4>
+        <p>
+          Para predescargar dependencias para compilaciones sin conexión.
+        </p>
+      </div>
+
+      <div class="block">
+        <h4>Qué:</h4>
+        <ul>
+          <li>Descarga módulos a la caché local sin realizar la compilación.</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h4>Cómo:</h4>
+        <pre><code>
+          go mod download
+        </code></pre>
+      </div>
+
+      <div class="block">
+        <h4>Caso de uso en la vida real:</h4>
+        <p>
+          Preparación de dependencias para entornos aislados.
+        </p>
+      </div>
+    </section>
+
+    <hr />
+
   </main>
 
 </body>
